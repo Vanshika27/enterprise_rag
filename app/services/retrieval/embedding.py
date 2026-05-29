@@ -4,7 +4,6 @@ from app.config import settings
 
 
 
-
 model = None
 BATCH_SIZE = 50 
 
